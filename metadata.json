@@ -1,0 +1,6 @@
+{
+  "name": "學生抽籤與自動分組系統",
+  "description": "專為教師設計的教學輔助工具，支援 CSV 上傳與文字貼上學生名單、隨機抽籤（附動畫音效與重複/不重複設定）及視覺化自動分組功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
